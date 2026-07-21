@@ -2,13 +2,13 @@ import { headerMenus } from './menuData';
 
 function Navigation() {
   return (
-    <nav className="hidden lg:block">
-      <ul className="flex items-center gap-5 xl:gap-7">
+    <nav className="hidden lg:block" dir="ltr">
+      <ul className="flex items-center gap-7 xl:gap-9">
         {headerMenus.map((item) => (
           <li key={item.id}>
             <a
               href={item.href}
-              className="text-[13px] font-medium text-slate-600 transition hover:text-slate-900"
+              className="text-[14px] font-medium text-slate-600 transition hover:text-slate-900"
             >
               {item.title}
             </a>

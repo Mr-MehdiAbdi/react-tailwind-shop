@@ -20,6 +20,10 @@ function Button({ children, variant = 'primary', size = 'md', className = '', ..
   return (
     <button
       className={`
+        inline-flex
+        items-center
+        justify-center
+        whitespace-nowrap
         rounded-full
         transition-all
         duration-300
