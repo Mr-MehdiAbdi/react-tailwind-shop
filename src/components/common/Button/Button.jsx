@@ -1,17 +1,32 @@
 const variants = {
   primary: 'bg-slate-700 text-white hover:bg-slate-800',
 
-  secondary: 'bg-white border border-slate-700 text-slate-700 hover:bg-slate-700 hover:text-white',
+  outline: 'border border-slate-400 bg-white hover:bg-slate-700 hover:text-white',
 
-  outline: 'border border-gray-300 hover:border-slate-700 hover:text-slate-700',
+  ghost: 'hover:bg-gray-100',
 
   danger: 'bg-red-500 text-white hover:bg-red-600',
 };
 
-function Button({ children, variant = 'primary', className = '', ...props }) {
+const sizes = {
+  sm: 'px-4 py-2 text-sm',
+
+  md: 'px-6 py-3',
+
+  lg: 'px-8 py-4',
+};
+
+function Button({ children, variant = 'primary', size = 'md', className = '', ...props }) {
   return (
     <button
-      className={`rounded-full px-6 py-3 transition duration-300 ${variants[variant]} ${className}`}
+      className={`
+        rounded-full
+        transition-all
+        duration-300
+        ${variants[variant]}
+        ${sizes[size]}
+        ${className}
+      `}
       {...props}
     >
       {children}
