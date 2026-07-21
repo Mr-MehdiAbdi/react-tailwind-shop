@@ -1,20 +1,24 @@
-import HeroImage from '../../../assets/images/hero.png';
+import Hero1 from '../../../assets/images/hero/hero-1.png';
+import Hero2 from '../../../assets/images/hero/hero-2.png';
+import Hero3 from '../../../assets/images/hero/hero-3.png';
 
 export const heroSlides = [
   {
     id: 1,
-    title: 'مجموعه پاییز و زمستان',
-    subtitle: 'COLLECTION 2026',
-    description: 'جدیدترین محصولات با طراحی مدرن و کیفیت بالا را همین حالا مشاهده کنید.',
-    image: HeroImage,
-    button: 'مشاهده محصولات',
+    title: 'مجموعه لباس های زمستانی جدید',
+    button: 'خرید',
+    image: Hero1,
   },
   {
     id: 2,
-    title: 'استایل متفاوت',
-    subtitle: 'NEW ARRIVAL',
-    description: 'با جدیدترین مدل‌های سال استایل خودت را کامل کن.',
-    image: HeroImage,
+    title: 'جدیدترین مدل های زنانه',
     button: 'خرید',
+    image: Hero1,
+  },
+  {
+    id: 3,
+    title: 'کالکشن جدید',
+    button: 'خرید',
+    image: Hero1,
   },
 ];
