@@ -13,12 +13,12 @@ export const heroSlides = [
     id: 2,
     title: 'جدیدترین مدل های زنانه',
     button: 'خرید',
-    image: Hero1,
+    image: Hero2,
   },
   {
     id: 3,
     title: 'کالکشن جدید',
     button: 'خرید',
-    image: Hero1,
+    image: Hero3,
   },
 ];

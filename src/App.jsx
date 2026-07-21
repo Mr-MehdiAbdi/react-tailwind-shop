@@ -1,12 +1,8 @@
 import './App.css';
-import Button from './components/common/Button/Button';
+import Home from './pages/Home/Home';
 
 function App() {
-  return (
-    <div className="min-h-screen flex items-center justify-center bg-blue-100">
-      <Button variant="primary">ورود</Button>
-    </div>
-  );
+  return <Home />;
 }
 
 export default App;
