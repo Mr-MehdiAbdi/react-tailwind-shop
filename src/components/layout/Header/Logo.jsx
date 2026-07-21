@@ -1,6 +1,6 @@
 function Logo() {
   return (
-    <a href="/" className="text-2xl font-black text-slate-800">
+    <a href="/" className="text-xl font-extrabold tracking-tight text-slate-900 lg:text-2xl">
       تیپ تک
     </a>
   );
