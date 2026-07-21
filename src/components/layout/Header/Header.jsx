@@ -90,7 +90,7 @@ function Header() {
           </div>
         </div>
 
-        <div className="hidden h-12 items-center justify-end border-t border-slate-100 lg:flex">
+        <div className="hidden h-12 items-center border-t border-slate-100 lg:flex" dir="rtl">
           <Navigation />
         </div>
 
