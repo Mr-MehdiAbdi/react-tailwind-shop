@@ -2,7 +2,7 @@ import { headerMenus } from './menuData';
 
 function Navigation() {
   return (
-    <nav className="hidden lg:block" dir="ltr">
+    <nav className="hidden lg:block" dir="rtl">
       <ul className="flex items-center gap-7 xl:gap-9">
         {headerMenus.map((item) => (
           <li key={item.id}>
