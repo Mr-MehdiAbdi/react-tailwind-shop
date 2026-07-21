@@ -10,7 +10,7 @@ function OfferBanner() {
           <article
             key={banner.id}
             dir="ltr"
-            className="grid min-h-56 items-center overflow-hidden rounded-2xl bg-[#dbe3f0] px-6 md:min-h-64 md:grid-cols-[180px_minmax(0,1fr)_280px] md:px-10"
+            className={`grid min-h-56 items-center overflow-hidden rounded-2xl bg-[#dbe3f0] px-6 md:min-h-64 md:grid-cols-[180px_minmax(0,1fr)_280px] md:px-10 ${index === 0 ? 'md:pr-0' : ''}`}
           >
             <Button
               variant="outline"
@@ -28,7 +28,7 @@ function OfferBanner() {
             <img
               src={banner.image}
               alt={banner.title}
-              className={`mr-0 ml-auto hidden h-64 w-auto justify-self-end object-contain object-bottom md:block md:h-72 ${index === 0 ? 'md:translate-x-8' : ''}`}
+              className="mr-0 ml-auto hidden h-64 w-auto justify-self-end object-contain object-bottom md:block md:h-72"
             />
           </article>
         ))}
