@@ -1,27 +1,27 @@
-import ClothingImage from '../../../assets/images/categories/clothing.png';
-import ShoesImage from '../../../assets/images/categories/shoes.png';
-import BagsImage from '../../../assets/images/categories/bags.png';
-import AccessoriesImage from '../../../assets/images/categories/accessories.png';
+import Clothes from '../../../assets/images/categories/clothes.png';
+import Shoes from '../../../assets/images/categories/shoes.png';
+import Bags from '../../../assets/images/categories/bags.png';
+import Accessories from '../../../assets/images/categories/accessories.png';
 
 export const categories = [
   {
     id: 1,
     title: 'لباس',
-    image: ClothingImage,
+    image: Clothes,
   },
   {
     id: 2,
     title: 'کفش',
-    image: ShoesImage,
+    image: Shoes,
   },
   {
     id: 3,
     title: 'کیف',
-    image: BagsImage,
+    image: Bags,
   },
   {
     id: 4,
     title: 'اکسسوری',
-    image: AccessoriesImage,
+    image: Accessories,
   },
 ];

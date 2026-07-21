@@ -1,11 +1,11 @@
-import CategoryCard from './CategoryCard';
+import CategoryItem from './CategoryItem';
 import { categories } from './categoryData';
 
 function CategoryGrid() {
   return (
-    <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+    <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
       {categories.map((category) => (
-        <CategoryCard key={category.id} {...category} />
+        <CategoryItem key={category.id} {...category} />
       ))}
     </div>
   );
