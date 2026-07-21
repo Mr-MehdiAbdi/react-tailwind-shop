@@ -1,22 +1,24 @@
-import Container from '../../common/Container/Container';
-import NavMenu from './NavMenu';
+import Container from '../../common/Container';
+
+import Logo from './Logo';
+import Navigation from './Navigation';
 import SearchBox from './SearchBox';
-import HeaderActions from './HeaderActions';
+import AuthButtons from './AuthButtons';
 
 function Header() {
   return (
-    <header className="sticky top-0 z-50 bg-white border-b">
+    <header className="bg-white border-b">
       <Container>
         <div className="flex items-center justify-between h-20">
-          {/* Logo */}
+          <Logo />
 
-          <h1 className="text-3xl font-black text-slate-800">TipTop</h1>
+          <Navigation />
 
-          <NavMenu />
+          <div className="flex items-center gap-4">
+            <SearchBox />
 
-          <SearchBox />
-
-          <HeaderActions />
+            <AuthButtons />
+          </div>
         </div>
       </Container>
     </header>
