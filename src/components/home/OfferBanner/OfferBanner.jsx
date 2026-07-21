@@ -4,26 +4,31 @@ import { promoBanners } from '../../../data/homeData';
 
 function OfferBanner() {
   return (
-    <section className="space-y-4 py-6">
-      <Container className="space-y-4">
+    <section className="py-6">
+      <Container className="space-y-3">
         {promoBanners.map((banner) => (
           <article
             key={banner.id}
-            className="grid min-h-[180px] items-center overflow-hidden rounded-2xl bg-slate-200 px-6 md:grid-cols-[140px_1fr_200px]"
+            dir="ltr"
+            className="grid min-h-56 items-center overflow-hidden rounded-2xl bg-[#dbe3f0] px-6 md:min-h-64 md:grid-cols-[180px_minmax(0,1fr)_280px] md:px-10"
           >
-            <Button variant="outline" size="sm" className="justify-self-start border-slate-400">
+            <Button
+              variant="outline"
+              size="sm"
+              className="h-11 justify-self-start border-slate-500 px-10 py-0 text-xl font-bold text-slate-600"
+            >
               خرید
             </Button>
 
-            <div className="space-y-1 text-center md:text-right">
-              <p className="text-sm text-slate-500">{banner.subtitle}</p>
-              <h3 className="text-2xl font-black text-slate-800">{banner.title}</h3>
+            <div className="space-y-2 text-center text-slate-900" dir="rtl">
+              <h3 className="text-4xl font-black leading-tight md:text-5xl">{banner.title}</h3>
+              <p className="text-2xl font-medium text-slate-700 md:text-3xl">{banner.subtitle}</p>
             </div>
 
             <img
               src={banner.image}
               alt={banner.title}
-              className="mr-auto hidden h-44 w-auto object-contain md:block"
+              className="mr-0 ml-auto hidden h-64 w-auto justify-self-end object-contain object-bottom md:block md:h-72"
             />
           </article>
         ))}
