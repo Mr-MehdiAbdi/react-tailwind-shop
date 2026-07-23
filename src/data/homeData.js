@@ -19,6 +19,7 @@ import Img24 from '../assets/images/24.png';
 import Img25 from '../assets/images/25.png';
 import Img26 from '../assets/images/26.png';
 import Img27 from '../assets/images/27.png';
+import ImgHero from '../assets/images/hero.png';
 
 export const featuredProducts = [
   {
@@ -83,8 +84,8 @@ export const promoBanners = [
 export const specialProducts = [
   {
     id: 1,
-    title: 'تی شرت زنانه',
-    category: 'زنانه',
+    title: 'کفش رانینگ مشکی',
+    category: 'کفش',
     price: '۵۹۰,۰۰۰',
     oldPrice: '۸۵۰,۰۰۰',
     discount: '۲۹٪',
@@ -92,8 +93,8 @@ export const specialProducts = [
   },
   {
     id: 2,
-    title: 'تی شرت نخی',
-    category: 'زنانه',
+    title: 'کفش بسکتبال حرفه ای',
+    category: 'کفش',
     price: '۷۴۰,۰۰۰',
     oldPrice: '۱,۱۰۰,۰۰۰',
     discount: '۳۳٪',
@@ -101,8 +102,8 @@ export const specialProducts = [
   },
   {
     id: 3,
-    title: 'کفش رانینگ',
-    category: 'کفش',
+    title: 'پالتو تدی زنانه',
+    category: 'زنانه',
     price: '۲,۳۵۰,۰۰۰',
     oldPrice: '۲,۹۹۰,۰۰۰',
     discount: '۱۸٪',
@@ -112,7 +113,7 @@ export const specialProducts = [
 
 export const featuredCollection = {
   title: '۲۰٪ تخفیف برای اولین خرید',
-  image: Img16,
+  image: ImgHero,
 };
 
 export const mostPopularProducts = [
@@ -123,7 +124,7 @@ export const mostPopularProducts = [
     price: '۱,۴۶۷,۰۰۰',
     oldPrice: '۱,۹۵۰,۰۰۰',
     discount: '۲۵٪',
-    image: Img17,
+    image: Img26,
   },
   {
     id: 2,
@@ -132,7 +133,7 @@ export const mostPopularProducts = [
     price: '۱,۲۱۹,۰۰۰',
     oldPrice: '۱,۴۵۰,۰۰۰',
     discount: '۱۶٪',
-    image: Img18,
+    image: Img25,
   },
   {
     id: 3,
@@ -141,7 +142,7 @@ export const mostPopularProducts = [
     price: '۱,۲۱۹,۰۰۰',
     oldPrice: '۱,۷۰۰,۰۰۰',
     discount: '۲۸٪',
-    image: Img19,
+    image: Img27,
   },
   {
     id: 4,
@@ -150,7 +151,7 @@ export const mostPopularProducts = [
     price: '۲,۶۷۷,۰۰۰',
     oldPrice: '۳,۲۱۰,۰۰۰',
     discount: '۱۶٪',
-    image: Img20,
+    image: Img16,
   },
   {
     id: 5,
@@ -159,7 +160,7 @@ export const mostPopularProducts = [
     price: '۲,۱۲۹,۰۰۰',
     oldPrice: '۲,۷۴۰,۰۰۰',
     discount: '۱۹٪',
-    image: Img21,
+    image: Img18,
   },
   {
     id: 6,
@@ -168,7 +169,7 @@ export const mostPopularProducts = [
     price: '۱,۹۵۰,۰۰۰',
     oldPrice: '۲,۲۵۰,۰۰۰',
     discount: '۱۳٪',
-    image: Img23,
+    image: Img17,
   },
 ];
 
@@ -180,7 +181,7 @@ export const womenCollection = [
     price: '۹۵۰,۰۰۰',
     oldPrice: '۱,۳۵۰,۰۰۰',
     discount: '۲۹٪',
-    image: Img24,
+    image: Img19,
   },
   {
     id: 2,
@@ -189,7 +190,7 @@ export const womenCollection = [
     price: '۷۴۰,۰۰۰',
     oldPrice: '۱,۰۲۰,۰۰۰',
     discount: '۲۷٪',
-    image: Img25,
+    image: Img20,
   },
   {
     id: 3,
@@ -198,12 +199,12 @@ export const womenCollection = [
     price: '۶۹۰,۰۰۰',
     oldPrice: '۹۸۰,۰۰۰',
     discount: '۳۰٪',
-    image: Img26,
+    image: Img21,
   },
 ];
 
 export const shoesHighlight = {
   title: 'انواع کفش های نایک',
   subtitle: 'تخفیف تا ۲۶٪',
-  image: Img27,
+  image: Img14,
 };

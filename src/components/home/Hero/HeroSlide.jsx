@@ -8,7 +8,7 @@ function HeroSlide({ title, image, button }) {
       </div>
 
       <div className="order-1 px-8 space-y-8 text-white lg:order-2 lg:px-12">
-        <h2 className="max-w-sm text-3xl font-extrabold leading-relaxed lg:text-[40px]">{title}</h2>
+        <h2 className="typo-hero-title max-w-sm">{title}</h2>
 
         <Button variant="ghost" className="border border-white/90 text-white hover:bg-white/15">
           {button}

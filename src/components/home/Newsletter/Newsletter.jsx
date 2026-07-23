@@ -9,8 +9,8 @@ function Newsletter() {
       <Container>
         <div className="rounded-2xl bg-slate-100 p-6 md:p-8">
           <div className="space-y-2 text-center">
-            <h3 className="text-2xl font-black text-slate-900">ثبت نام در خبرنامه فروشگاه ما</h3>
-            <p className="text-sm text-slate-600">
+            <h3 className="typo-heading-md">ثبت نام در خبرنامه فروشگاه ما</h3>
+            <p className="typo-body">
               اولین نفر باشید که از جدیدترین محصولات، جشنواره ها و پیشنهادهای ویژه با خبر می شوید.
             </p>
           </div>

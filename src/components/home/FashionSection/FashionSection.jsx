@@ -10,8 +10,8 @@ function FashionSection() {
         <SectionTitle title="فروش ویژه انواع لباس مجلسی" />
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {womenCollection.map((product) => (
-            <ProductCard key={product.id} {...product} />
+          {womenCollection.map((product, index) => (
+            <ProductCard key={product.id} {...product} animationIndex={index} />
           ))}
         </div>
       </Container>

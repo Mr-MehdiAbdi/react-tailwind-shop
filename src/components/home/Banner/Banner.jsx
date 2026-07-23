@@ -2,20 +2,23 @@ import Container from '../../common/Container';
 import { featuredCollection } from '../../../data/homeData';
 
 function Banner() {
+  const [highlightText, ...restTitleParts] = featuredCollection.title.split(' ');
+  const normalTitle = restTitleParts.join(' ');
+
   return (
     <section className="py-10">
       <Container>
         <article className="overflow-hidden rounded-2xl bg-slate-100">
-          <div className="grid items-center gap-6 px-6 py-6 md:grid-cols-2 md:px-12">
-            <div className="space-y-2 text-center md:text-right">
-              <p className="text-sm text-slate-500">پیشنهاد ویژه</p>
-              <h3 className="text-3xl font-black text-slate-900">{featuredCollection.title}</h3>
-            </div>
+          <div className="flex flex-col items-center px-6 pt-8 md:px-12 md:pt-10">
+            <h3 className="typo-banner-title text-center">
+              <span className="font-black">{highlightText}</span>{' '}
+              <span className="font-medium">{normalTitle}</span>
+            </h3>
 
             <img
               src={featuredCollection.image}
               alt={featuredCollection.title}
-              className="mx-auto h-52 w-auto object-contain"
+              className="object-contain w-auto h-64 mt-5 md:mt-7 md:h-96"
             />
           </div>
         </article>

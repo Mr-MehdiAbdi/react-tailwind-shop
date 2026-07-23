@@ -1,1 +1,51 @@
 @import 'tailwindcss';
+
+@layer components {
+  .typo-hero-title {
+    @apply text-3xl font-extrabold leading-relaxed lg:text-4xl;
+  }
+
+  .typo-section-title {
+    @apply text-3xl font-bold text-slate-800;
+  }
+
+  .typo-banner-title {
+    @apply text-3xl text-slate-900 md:text-4xl;
+  }
+
+  .typo-heading-lg {
+    @apply text-3xl font-black text-slate-900;
+  }
+
+  .typo-heading-md {
+    @apply text-2xl font-black text-slate-900;
+  }
+
+  .typo-heading-sm {
+    @apply text-lg font-bold text-slate-900;
+  }
+
+  .typo-body {
+    @apply text-sm text-slate-600;
+  }
+
+  .typo-subtle {
+    @apply text-sm text-slate-500;
+  }
+
+  .typo-caption {
+    @apply text-xs text-slate-500;
+  }
+
+  .typo-price {
+    @apply text-lg font-extrabold text-slate-900;
+  }
+
+  .typo-old-price {
+    @apply text-sm text-slate-400 line-through;
+  }
+
+  .typo-brand {
+    @apply text-4xl font-black leading-none tracking-tight text-slate-800;
+  }
+}

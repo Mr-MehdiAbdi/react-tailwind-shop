@@ -1,4 +1,4 @@
-import Clothes from '../../../assets/images/categories/clothes.png';
+import Clothes from '../../../assets/images/categories/clothing.png';
 import Shoes from '../../../assets/images/categories/shoes.png';
 import Bags from '../../../assets/images/categories/bags.png';
 import Accessories from '../../../assets/images/categories/accessories.png';

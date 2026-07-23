@@ -48,7 +48,7 @@ function ProductSlider() {
       <Container>
         <div className="flex flex-col items-center justify-between gap-5 mb-8 md:flex-row md:items-end">
           <div dir="rtl" className="space-y-1 text-center md:text-right">
-            <h2 className="text-3xl font-bold text-slate-800">فروش ویژه</h2>
+            <h2 className="typo-section-title">فروش ویژه</h2>
           </div>
 
           <div dir="ltr" className="flex items-end gap-1.5">
@@ -58,7 +58,7 @@ function ProductSlider() {
                   <div className="flex h-12 w-full items-center justify-center rounded-xl bg-[#ff4f9e] text-white">
                     <span className="text-xl font-bold leading-none">{formatUnit(item.value)}</span>
                   </div>
-                  <span className="text-[11px] font-semibold text-slate-500">{item.label}</span>
+                  <span className="typo-caption font-semibold">{item.label}</span>
                 </div>
 
                 {index < countdownItems.length - 1 && (
@@ -70,8 +70,8 @@ function ProductSlider() {
         </div>
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {specialProducts.map((product) => (
-            <ProductCard key={product.id} {...product} specialLayout />
+          {specialProducts.map((product, index) => (
+            <ProductCard key={product.id} {...product} specialLayout animationIndex={index} />
           ))}
         </div>
       </Container>

@@ -9,7 +9,7 @@ function CategoryItem({ title, image }) {
         />
       </div>
 
-      <h3 className="text-lg font-medium text-slate-700">{title}</h3>
+      <h3 className="typo-heading-sm font-medium text-slate-700">{title}</h3>
     </button>
   );
 }

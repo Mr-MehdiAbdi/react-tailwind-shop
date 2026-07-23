@@ -21,8 +21,8 @@ function OfferBanner() {
             </Button>
 
             <div className="space-y-2 text-center text-slate-900" dir="rtl">
-              <h3 className="text-3xl font-extrabold leading-tight md:text-4xl">{banner.title}</h3>
-              <p className="text-lg font-medium text-slate-700 md:text-2xl">{banner.subtitle}</p>
+              <h3 className="typo-banner-title font-extrabold leading-tight">{banner.title}</h3>
+              <p className="text-lg font-medium text-slate-700">{banner.subtitle}</p>
             </div>
 
             <img

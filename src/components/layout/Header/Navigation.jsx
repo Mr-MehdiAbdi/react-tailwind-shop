@@ -8,7 +8,7 @@ function Navigation() {
           <li key={item.id}>
             <a
               href={item.href}
-              className="text-right text-[14px] font-medium text-slate-600 transition hover:text-slate-900"
+              className="text-right text-sm font-medium text-slate-600 transition hover:text-slate-900"
             >
               {item.title}
             </a>

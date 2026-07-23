@@ -1,6 +1,6 @@
 import Hero1 from '../../../assets/images/hero/hero-1.png';
-import Hero2 from '../../../assets/images/hero/hero-2.png';
-import Hero3 from '../../../assets/images/hero/hero-3.png';
+import Hero2 from '../../../assets/images/hero/hero-1.png';
+import Hero3 from '../../../assets/images/hero/hero-1.png';
 
 export const heroSlides = [
   {

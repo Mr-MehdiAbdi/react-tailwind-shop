@@ -78,7 +78,7 @@ function Header() {
               </button>
             </div>
 
-            <AuthButtons className="h-10 border-slate-400 px-4 py-0 text-[15px] font-medium text-slate-700" />
+            <AuthButtons className="h-10 border-slate-400 px-4 py-0 text-sm font-medium text-slate-700" />
           </div>
 
           <div className="mx-auto w-full max-w-xl">
